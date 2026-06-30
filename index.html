@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📖 Daily Journal</h1>
+
+    <!-- Top Controls -->
+    <div class="top-controls">
+
+        <select id="category">
+            <option value="Personal">Personal</option>
+            <option value="Study">Study</option>
+            <option value="Work">Work</option>
+            <option value="Travel">Travel</option>
+            <option value="Health">Health</option>
+            <option value="Others">Others</option>
+        </select>
+
+        <select id="mood">
+            <option value="😊 Happy">😊 Happy</option>
+            <option value="😔 Sad">😔 Sad</option>
+            <option value="😎 Excited">😎 Excited</option>
+            <option value="😴 Tired">😴 Tired</option>
+            <option value="😡 Angry">😡 Angry</option>
+            <option value="😍 Loved">😍 Loved</option>
+        </select>
+
+        <input type="date" id="date">
+
+    </div>
+
+    <!-- Search -->
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search journal..."
+        onkeyup="searchEntries()">
+
+    <!-- Statistics -->
+    <div class="stats">
+        <p>Total Entries: <span id="count">0</span></p>
+    </div>
+
+    <!-- Journal Title -->
+    <input
+        type="text"
+        id="title"
+        placeholder="Journal Title">
+
+    <!-- Journal Content -->
+    <textarea
+        id="journal"
+        rows="8"
+        placeholder="Write your thoughts here..."></textarea>
+
+    <!-- Main Buttons -->
+    <div class="button-group">
+
+        <button onclick="saveJournal()">
+            💾 Save Entry
+        </button>
+
+        <button onclick="toggleTheme()">
+            🌙 Dark Mode
+        </button>
+
+        <button onclick="downloadJournal()">
+            📥 Export TXT
+        </button>
+
+        <button onclick="deleteAll()">
+            🗑 Delete All
+        </button>
+
+    </div>
+
+    <hr>
+
+    <h2>📚 My Journal Entries</h2>
+
+    <!-- Journal Entries -->
+    <div id="entries"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
